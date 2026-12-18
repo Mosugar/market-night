@@ -1,0 +1,6 @@
+node_modules/
+_scratch/
+still_*
+part_*
+__pycache__/
+.DS_Store
